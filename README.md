@@ -1,7 +1,7 @@
 # Face Authentication Attendance System (LBPH)
 
 A real-time **Face Authentication–based Attendance System** built using **Python and OpenCV (LBPH Face Recognizer)**.
-This project was developed as part of an **AI/ML Intern Assignment** and is designed to be **simple, explainable, and practical**, just like a real intern-level industry project.
+This project was developed as part of an **AI/ML Intern Assignment** and is designed to be **simple, explainable, and practical**.
 
 ---
 
